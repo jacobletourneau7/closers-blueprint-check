@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Where did your most recent deal slow down? Get a video opener, a personal invite and a call opener from Closer’s Blueprint. No email required.">
+  <meta property="og:title" content="Closer’s Blueprint · Free Sales Cycle Check">
+  <meta property="og:description" content="Choose one. Get three scripts for your next deal. No email required.">
+  <meta property="og:type" content="website">
+  <title>Free Sales Cycle Check · Closer’s Blueprint</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Montserrat:wght@600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+  <style>
+    :root {
+      --ink: #0b0b0d;
+      --ink-2: #111114;
+      --panel: #141417;
+      --panel-warm: #17150e;
+      --line: #2a2a30;
+      --line-strong: #3a3a40;
+      --gold: #f5c542;
+      --gold-soft: rgba(245,197,66,0.14);
+      --gold-line: rgba(245,197,66,0.45);
+      --white: #ffffff;
+      --soft: #c9c9cf;
+      --dim: #9a9aa3;
+      --radius: 14px;
+      --head: "Anton","Impact","Arial Narrow",sans-serif;
+      --label: "Montserrat","Inter",Arial,sans-serif;
+      --body: "Inter","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+      color-scheme: dark;
+      background:var(--ink);
+      color:var(--white);
+      font:400 100%/1.55 var(--body);
+      -webkit-text-size-adjust:100%;
+      -webkit-font-smoothing:antialiased;
+    }
+    *,*::before,*::after {box-sizing:border-box}
+    [hidden] {display:none!important}
+    body,h1,h2,h3,p,fieldset {margin:0}
+    body {
+      display:flex; flex-direction:column; min-height:100vh; min-height:100svh;
+      background:radial-gradient(ellipse 66% 35rem at 6% 0%,rgba(245,197,66,.045),transparent 75%),var(--ink);
+    }
+    main {display:flex; flex:1; flex-direction:column; justify-content:center}
+    .wrap {width:min(calc(100% - 2.25rem),36rem); margin-inline:auto}
+    a {color:var(--gold); text-underline-offset:.22em}
+    button,input {color:inherit; font:inherit; margin:0}
+    button,a,input[type=checkbox],label.check {cursor:pointer; touch-action:manipulation}
+    button {background:none; padding:0; min-height:44px; border:0; font-family:var(--label); font-weight:700}
+    input {min-width:0; max-width:100%; accent-color:var(--gold)}
+    button:disabled,fieldset:disabled * {cursor:default}
+    :focus-visible {outline:3px solid var(--gold); outline-offset:4px}
+    [tabindex="-1"]:focus {outline:none}
+    ::selection {color:var(--ink); background:var(--gold)}
+    svg {display:block; flex:none}
+    .i {width:1.25rem; height:1.25rem; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+    .sr {position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap}
+    .mast {display:flex; align-items:center; justify-content:space-between; gap:.5rem; min-height:4.35rem; border-bottom:1px solid var(--line)}
+    .brand {
+      display:grid; grid-template-columns:auto 1fr; gap:.15rem .72rem; align-items:center;
+      font:700 .65rem/1.28 var(--label); letter-spacing:.125em; text-transform:uppercase; color:var(--gold);
+    }
+    .brand strong {color:var(--white); font-weight:900; font-size:.98rem; letter-spacing:-.024em; line-height:1.2}
+    .mark {color:var(--gold); width:2.05rem; height:auto; grid-row:span 2}
+    .brand .dot {display:none}
+    .privacy-link,.change {display:inline-flex; align-items:center; justify-content:center; min-width:44px; gap:.4rem; font-size:.81rem; color:var(--soft); font-weight:600}
+    .privacy-link {color:var(--dim)}
+    .privacy-link span {display:none}
+    .privacy-link .i {width:1.12rem; height:1.12rem}
+
+    /* One decision. The video remains available without a selection. */
+    .intro {display:grid; grid-template-columns:minmax(0,1fr); gap:1.4rem; padding:1.7rem 0 2rem}
+    .lead {min-width:0; container-type:inline-size}
+    h1,h2,.club h3 {font-family:var(--head); text-transform:uppercase; font-weight:400; line-height:1.06; letter-spacing:.005em}
+    h1 {font-size:clamp(2.12rem,11.9vw,4.7rem); line-height:1.075; text-wrap:balance}
+    h1 em {display:block}
+    h1 em,h2 span {font-style:normal; color:var(--gold)}
+    @supports (font-size:1cqi) {
+      h1 {font-size:clamp(2rem,13.3cqi,4.7rem)}
+    }
+    .sub {margin-top:1rem; font-size:1rem; line-height:1.5; letter-spacing:-.012em; color:var(--soft); max-width:26rem; text-wrap:balance}
+    .sub strong {font-weight:600; color:var(--white)}
+    .sub span {display:inline-block; color:var(--soft)}
+    .wave {display:none}
+    .choices {display:grid; gap:.625rem}
+    .choice {
+      display:flex; align-items:center; width:100%; gap:.72rem; min-height:3.92rem; padding:.7rem .9rem;
+      color:var(--white); text-align:left; font-size:.924rem; letter-spacing:-.018em; line-height:1.35;
+      background:var(--panel); border:1px solid var(--line-strong); border-radius:var(--radius);
+      transition:background-color .15s,border-color .15s,transform .15s;
+    }
+    .symbol {
+      display:grid; place-items:center; width:2.22rem; height:2.22rem; flex:none;
+      color:var(--gold); background:var(--gold-soft); border-radius:9px;
+    }
+    .symbol .i {width:1.27rem; height:1.27rem}
+    .arrow {margin-left:auto; color:var(--dim); transition:transform .15s,color .15s}
+    .choice[aria-pressed=true] {background:var(--panel-warm); border-color:var(--gold); box-shadow:inset 0 0 0 1px var(--gold)}
+    .choice[aria-pressed=true] .symbol {background:var(--gold); color:var(--ink)}
+    .choice[aria-pressed=true] .arrow {color:var(--gold)}
+    .choice:active,.video:active,.copy:active,.submit:enabled:active {transform:translateY(1px)}
+    .handoff {min-width:0}
+    .intro .handoff {margin-top:1.12rem}
+    .video {
+      width:100%; display:flex; align-items:center; justify-content:center; gap:.62rem;
+      text-decoration:none; min-height:3.5rem; padding:.84rem .8rem; text-align:center;
+      font:800 .885rem/1.32 var(--label); letter-spacing:-.016em;
+      border:1px solid var(--gold-line); border-radius:var(--radius);
+      color:var(--gold); background:var(--panel-warm);
+      transition:background-color .16s,border-color .16s,transform .16s,box-shadow .16s;
+    }
+    .video .play {width:1.46rem; height:1.46rem}
+    .video .external {width:1.03rem; height:1.03rem; stroke-width:2.15}
+    .disclosure {margin-top:.8rem; font-size:.82rem; line-height:1.55; color:var(--dim); text-wrap:pretty}
+    .disclosure strong {font-weight:600; color:var(--soft)}
+    .club .video,.submit {border-color:var(--gold); background:var(--gold); color:var(--ink)}
+    .club .video {min-height:3.8rem; box-shadow:0 6px 24px rgba(245,197,66,.09)}
+
+    /* The script text stays selectable. Copy sits beside the name on narrow screens. */
+    .results {border-top:1px solid var(--line); padding:1.8rem 0 2.25rem}
+    .result-head {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.28rem .65rem}
+    h2 {font-size:clamp(1.7rem,7.65vw,3.3rem)}
+    .change {color:var(--soft); font-size:.75rem; letter-spacing:-.02em}
+    .change .i {width:.98rem; height:.98rem}
+    .tip {margin:.45rem 0 1.7rem; font-size:.97rem; color:var(--soft); text-wrap:pretty}
+    .scripts {display:grid; grid-template-columns:minmax(0,1fr); gap:.85rem}
+    .script {
+      position:relative; display:grid; align-content:start; align-items:center;
+      grid-template-columns:minmax(0,1fr) auto; gap:.46rem .45rem; padding:.86rem 1rem 1.06rem;
+      min-width:0; border:1px solid var(--line); border-radius:var(--radius); background:var(--panel);
+    }
+    .script.best {background:var(--panel-warm); border-color:var(--gold-line)}
+    .script.best::before {
+      content:"Start here"; position:absolute; left:1rem; top:0; transform:translateY(-51%);
+      padding:.24rem .55rem; border-radius:.32rem; background:var(--gold); color:var(--ink);
+      font:800 .63rem/1.2 var(--label); letter-spacing:.1em; text-transform:uppercase;
+    }
+    .script h3,.mail h3 {font:800 1.13rem/1.23 var(--label); letter-spacing:-.03em}
+    .line {grid-column:1/-1; font-size:1rem; color:var(--soft); line-height:1.55; user-select:text; -webkit-user-select:text}
+    .best .line {color:var(--white)}
+    .copy,.decision,.submit {
+      display:inline-flex; align-items:center; justify-content:center; gap:.45rem;
+      border-radius:9px; padding:.6rem .85rem; font:700 .86rem/1.35 var(--label);
+      transition:background-color .15s,border-color .15s,color .15s;
+    }
+    .copy {grid-area:1/2; color:var(--gold); font-size:.82rem; background:var(--gold-soft); padding-inline:.72rem}
+    .copy .i {width:1rem; height:1rem}
+    .copy-status {grid-column:1/-1; font-size:.89rem; color:var(--gold)}
+    .next {display:grid; grid-template-columns:minmax(0,1fr); gap:2rem; margin-top:1.25rem}
+    .club {
+      display:grid; grid-template-columns:minmax(0,1fr); gap:1.42rem; align-items:center;
+      padding:1.4rem 0; border-block:1px solid var(--line-strong);
+    }
+    .club h3 {font-size:clamp(1.8rem,6.7vw,2.55rem)}
+    .club-description {margin-top:.66rem; font-size:.96rem; line-height:1.63; color:var(--soft)}
+    .mail {width:100%; max-width:47rem; margin-inline:auto; min-width:0}
+    .mail h3 {display:flex; align-items:center; gap:.68rem; font-size:1.27rem}
+    .mail h3 .i {width:1.5rem; height:1.5rem; color:var(--gold)}
+    fieldset {min-width:0; padding:0; border:0}
+    .inputs {display:grid; grid-template-columns:minmax(0,1fr); gap:1rem; margin-top:1.25rem}
+    .field {display:block; font:700 .88rem/1.45 var(--label); margin-bottom:.38rem}
+    .optional {font:400 .84rem/1.4 var(--body); color:var(--dim)}
+    input:not([type=checkbox]) {
+      display:block; width:100%; line-height:1.42; padding:.78rem; font-size:1rem;
+      border:1px solid var(--line-strong); border-radius:.55rem; background:var(--panel); color:var(--white);
+    }
+    .checks {margin:.85rem 0}
+    .check {display:flex; gap:.72rem; align-items:flex-start; min-height:44px; font-size:.92rem; color:var(--soft); padding:.42rem 0}
+    input[type=checkbox] {width:1.22rem; height:1.22rem; flex:none; margin-top:.08rem}
+    .submit {min-height:3.2rem; width:100%; font-size:.96rem; font-weight:800}
+    .submit:disabled {background:var(--line); color:var(--soft)}
+    .note {font-size:.85rem; line-height:1.55; color:var(--dim); margin-top:.6rem}
+    #form-status:not(:empty) {margin-top:1rem; color:var(--white); padding:1rem; background:var(--panel-warm); border-left:3px solid var(--gold); border-radius:0 9px 9px 0}
+    #form-status.warn:not(:empty) {color:var(--soft); background:var(--ink-2)}
+    #delivery:not([aria-busy="true"]) #fields:disabled {color:var(--soft)}
+    .privacy {
+      display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between; gap:.95rem 1.4rem;
+      border-top:1px solid var(--line); padding:1.2rem 0 max(1.2rem,env(safe-area-inset-bottom));
+      color:var(--dim); font-size:.81rem; line-height:1.55;
+    }
+    .privacy p {flex:1 1 24rem; max-width:48rem; text-wrap:pretty}
+    .privacy strong {color:var(--soft); font-weight:600}
+    .actions {display:flex; gap:.55rem}
+    .decision {font-size:.81rem; min-width:5.7rem; border:1px solid var(--line-strong); color:var(--soft); background:var(--ink-2)}
+    .decision[aria-pressed=true] {color:var(--gold); border-color:var(--gold-line)}
+
+    @media (max-width:369px) {
+      .wrap {width:calc(100% - 1.7rem)}
+      .choice {padding-inline:.65rem; font-size:.8375rem; gap:.55rem}
+      .symbol {width:1.95rem; height:1.95rem}
+      .arrow {width:1rem}
+      .video {gap:.45rem; padding-inline:.55rem; font-size:.82rem}
+      .video .external {display:none}
+      .change {font-size:.72rem}
+      .script {padding-inline:.86rem}
+    }
+    @media (min-width:480px) {
+      .mast {min-height:5rem}
+      .privacy-link span {display:inline}
+      .intro {padding:2.6rem 0; gap:2rem}
+      .choices {gap:.78rem}
+      .choice {min-height:4.65rem; gap:1rem; padding:.92rem 1.15rem; font-size:1.05rem}
+      .symbol {width:2.55rem; height:2.55rem}
+      .symbol .i {width:1.44rem; height:1.44rem}
+      .sub {font-size:1.13rem; margin-top:1.32rem}
+      .video {font-size:1rem; gap:.8rem; min-height:3.8rem}
+      .disclosure {font-size:.865rem}
+      .change {font-size:.86rem}
+      .tip {font-size:1.05rem}
+      .script {padding:1.07rem 1.3rem 1.4rem}
+      .script h3 {font-size:1.23rem}
+      .script.best::before {left:1.3rem}
+      .mail h3 {font-size:1.5rem}
+      .inputs {grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.25rem}
+    }
+    @media (min-width:860px) {
+      .wrap {width:min(90%,71rem)}
+      .mast {min-height:5.6rem}
+      .brand {display:flex; gap:.95rem; font-size:.71rem; letter-spacing:.16em}
+      .brand .dot {display:inline; font-size:1.4rem; font-weight:700; letter-spacing:0; line-height:1}
+      .brand strong {font-size:1.08rem}
+      .mark {width:2.15rem}
+      .intro {
+        grid-template-columns:minmax(0,1.03fr) minmax(0,1fr);
+        gap:clamp(2rem,6.5vw,6.2rem); align-items:center; padding:clamp(2.9rem,7.4vh,6rem) 0;
+      }
+      h1 {font-size:clamp(3rem,5.5vw,4.7rem)}
+      @supports (font-size:1cqi) {
+        h1 {font-size:clamp(2.8rem,13.25cqi,4.65rem)}
+      }
+      .sub {font-size:clamp(1.08rem,1.48vw,1.24rem); margin-top:1.45rem; max-width:23em}
+      .wave {display:block; margin-top:clamp(1.6rem,3.1vw,2.7rem); width:94%; max-width:31rem; height:auto; color:var(--gold)}
+      .choice {min-height:clamp(4.5rem,6.15vw,5.15rem); font-size:clamp(.96rem,1.35vw,1.12rem)}
+      .intro .handoff {margin-top:1.4rem}
+      .video {font-size:clamp(.9rem,1.28vw,1.05rem)}
+      .results {padding:3.45rem 0}
+      .tip {margin:.72rem 0 2.2rem}
+      .scripts {grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem}
+      .script {display:flex; flex-direction:column; align-items:flex-start; padding:1.65rem clamp(1rem,1.7vw,1.55rem) 1.35rem}
+      .script h3 {font-size:clamp(1.17rem,1.7vw,1.4rem)}
+      .line {margin:.4rem 0 .88rem; font-size:1.04rem; line-height:1.6}
+      .copy {margin-top:auto; min-width:6.5rem; padding-inline:.9rem; font-size:.88rem}
+      .next {margin-top:1.55rem; gap:3.2rem}
+      .club {
+        grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:clamp(1.6rem,4vw,4.2rem);
+        background:linear-gradient(105deg,var(--ink-2) 25%,var(--panel-warm));
+        padding:clamp(1.4rem,3.1vw,2.6rem); border:1px solid var(--gold-line); border-radius:var(--radius);
+      }
+      .club-copy {grid-area:1/1}
+      .club .handoff {grid-area:1/2}
+      .club .video {font-size:clamp(.88rem,1.17vw,1.03rem)}
+      .privacy {padding:1.5rem 0}
+    }
+    @media (min-width:860px) and (max-width:949px) {
+      .choice {padding-inline:.84rem; gap:.7rem}
+      .video {gap:.55rem; padding-inline:.7rem}
+      .club .video .external {display:none}
+    }
+    @media (min-width:370px) and (max-width:389px) {
+      .video {padding-inline:.6rem; gap:.52rem; font-size:.86rem}
+    }
+    @media (hover:hover) {
+      .choice:hover {background:var(--panel-warm); border-color:var(--gold-line)}
+      .choice:hover .arrow {transform:translateX(3px); color:var(--gold)}
+      .choice[aria-pressed=true]:hover {border-color:var(--gold)}
+      .change:hover,.privacy-link:hover {color:var(--gold)}
+      .intro .video:hover,.copy:hover {background:var(--gold); border-color:var(--gold); color:var(--ink)}
+      .club .video:hover,.submit:enabled:hover {box-shadow:0 0 0 4px var(--gold-soft),0 6px 24px rgba(245,197,66,.12)}
+      .decision:hover {border-color:var(--soft); color:var(--white)}
+    }
+    @media (prefers-reduced-motion:reduce) {*,*::after,*::before {transition:none!important}}
+    @media (forced-colors:active) {
+      .wave {display:none}
+      .choice,.video,.submit,.copy {border:1px solid ButtonText}
+      .choice[aria-pressed=true],.script.best {outline:2px solid Highlight}
+    }
+  </style>
+  <noscript><style>
+    .choices,.privacy-link,.change,.copy,.mail,.privacy {display:none}
+    #results[hidden] {display:block!important}
+  </style></noscript>
+</head>
+<body>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <defs>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+      <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15.5 5V4.8A1.8 1.8 0 0 0 13.7 3H5a2 2 0 0 0-2 2v8.7a1.8 1.8 0 0 0 1.8 1.8H5"/></symbol>
+      <symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z" stroke-width="1.1" fill="currentColor"/></symbol>
+      <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    </defs>
+  </svg>
+  <header class="mast wrap">
+    <p class="brand">
+      <svg class="mark" viewBox="0 0 36 36" aria-hidden="true">
+        <path d="m1 10 17-9 17 9-17 9z" fill="currentColor"/>
+        <path d="m1 18 6-3 11 6 11-6 6 3-17 9z" fill="currentColor"/>
+        <path d="m1 26 6-3 11 6 11-6 6 3-17 9z" fill="currentColor"/>
+      </svg>
+      <strong>Closer’s Blueprint</strong> <span class="dot">·</span> <span>Free Sales Cycle Check</span>
+    </p>
+    <button class="privacy-link" id="settings" type="button" aria-label="Privacy choices" aria-controls="privacy" aria-expanded="true">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 8 3v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5z"/><path d="m8.5 11.7 2.3 2.3 4.7-5"/></svg>
+      <span>Privacy</span>
+    </button>
+  </header>
+
+  <main class="wrap">
+    <section class="intro" aria-labelledby="question">
+      <div class="lead">
+        <h1 id="question">Where did your most recent deal <em>slow down?</em></h1>
+        <p class="sub">Choose one. Get <strong>three scripts</strong> for your next deal. <span>No email required.</span></p>
+        <svg class="wave" viewBox="0 0 500 130" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="sound" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="currentColor" stop-opacity=".25"/>
+              <stop offset=".28" stop-color="currentColor"/>
+              <stop offset=".86" stop-color="currentColor" stop-opacity=".82"/>
+              <stop offset="1" stop-color="currentColor" stop-opacity=".45"/>
+            </linearGradient>
+          </defs>
+          <g fill="none" stroke="currentColor">
+            <path opacity=".12" stroke-dasharray="2 6" d="M10 10H490M10 120H490M10 65H490"/>
+            <path opacity=".24" d="M10 5v10m60-8v6m60-6v6m60-6v6m60-8v10m60-8v6m60-6v6m60-6v6m60-8v10M10 115v10m60-8v6m60-6v6m60-6v6m60-8v10m60-8v6m60-6v6m60-6v6m60-8v10"/>
+          </g>
+          <g fill="none" stroke-width="2.7" stroke-linecap="round">
+            <path stroke="url(#sound)" d="M10 64v2M15 63v4M20 61v8M25 62v6M30 59v12M35 56v18M40 59v12M45 61v8M50 59v12M55 54v22M60 48v34M65 41v48M70 49v32M75 52v26M80 44v42M85 37v56M90 45v40M95 55v20M100 59v12M105 57v16M110 61v8M115 62v6M120 62v6M125 59v12M130 54v22M135 56v18M140 47v36M145 40v50M150 48v34M155 55v20M160 49v32M165 39v52M170 30v70M175 19v92M180 30v70M185 46v38M190 35v60M195 24v82M200 34v62M205 43v44M210 49v32M215 56v18M220 59v12M225 61v8M230 58v14M235 60v10M240 62v6M245 60v10M250 54v22M255 48v34M260 38v54M265 45v40M270 54v22M275 50v30M280 44v42M285 51v28M290 56v18M295 59v12M300 62v6M305 60v10M310 61v8"/>
+            <path stroke="var(--dim)" opacity=".46" d="M345 63v4M350 61v8M355 57v16M360 59v12M365 60v10M370 54v22M375 58v14M380 61v8M385 57v16M390 59v12M395 62v6M400 63v4M405 64v2M410 63v4M415 62v6M420 63v4M425 64v2M430 64v2M435 64v2M440 64v2M445 63v4M450 64v2M455 64v2M460 64v2M465 64v2M470 64v2M475 64v2M480 64v2M485 64v2M490 64v2"/>
+          </g>
+          <path stroke="currentColor" opacity=".42" stroke-dasharray="3 4" d="M330 10V120"/>
+          <circle cx="330" cy="65" r="12" fill="var(--gold-soft)" stroke="var(--gold-line)"/>
+          <circle cx="330" cy="65" r="4.5" fill="currentColor"/>
+        </svg>
+      </div>
+      <div>
+        <div class="choices" role="group" aria-labelledby="question">
+          <button type="button" class="choice" data-answer="explaining_offer" aria-pressed="false" aria-controls="results">
+            <span class="symbol"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h8a5 5 0 0 1 5 5v3a5 5 0 0 1-5 5h-5l-5.5 3v-4A5 5 0 0 1 3 13v-3a5 5 0 0 1 5-5zM7.5 10h9m-9 3.5h6"/></svg></span>
+            I kept explaining the offer
+            <svg class="i arrow" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+          <button type="button" class="choice" data-answer="stopped_replying" aria-pressed="false" aria-controls="results">
+            <span class="symbol"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14.5" rx="3"/><path d="m3.5 7 7 5a2.5 2.5 0 0 0 3 0l7-5"/></svg></span>
+            My buyer stopped replying
+            <svg class="i arrow" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+          <button type="button" class="choice" data-answer="no_decision" aria-pressed="false" aria-controls="results">
+            <span class="symbol"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-3.5c0-4 6-4.5 6-9.5V3.5M12 17.5C12 13.5 6 13 6 8V3.5M2.5 7 6 3.5 9.5 7m5 0L18 3.5 21.5 7"/></svg></span>
+            We couldn’t reach a decision
+            <svg class="i arrow" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+          <button type="button" class="choice" data-answer="unsure" aria-pressed="false" aria-controls="results">
+            <span class="symbol"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9 9.2a3 3 0 1 1 4.3 2.7c-.8.4-1.3 1-1.3 2m0 3h.01" stroke-width="2"/></svg></span>
+            I’m unsure
+            <svg class="i arrow" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+        </div>
+        <div class="handoff">
+          <a class="video" data-exit="skip" rel="sponsored noreferrer" href="https://www.skool.com/closers-blueprint/about?ref=22c22d8b6e7a417b8ec5ff1da0a4634f">
+            <svg class="i play" aria-hidden="true"><use href="#play"/></svg>
+            <span>Skip to Sean’s 8:16 video on Skool</span>
+            <svg class="i external" aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <p class="disclosure"><strong>Joining is optional. US$97 per month, cancel anytime.</strong> Sean Malone is head coach. I’m Jacob Letourneau, co-founder and coach. I earn 40% of each monthly payment credited to my link.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="results" id="results" aria-labelledby="results-title" hidden>
+      <div class="result-head">
+        <h2 id="results-title" tabindex="-1">Your three <span>scripts</span></h2>
+        <button type="button" class="change" id="change">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11V4m0 7h7M5 11a8 8 0 1 1 2 7"/></svg>
+          Change answer
+        </button>
+      </div>
+      <p class="tip" id="tip">Adapt one line to a real conversation.</p>
+      <div class="scripts" id="scripts">
+        <article class="script" data-for="explaining_offer" data-script="video_opener">
+          <h3>Video opener</h3>
+          <p class="line">If you’re [buyer] dealing with [problem], here’s how we use [method]. I’ll show you the first step and why it matters now.</p>
+          <button type="button" class="copy" aria-label="Copy video opener"><svg class="i" aria-hidden="true"><use href="#copy"/></svg><span>Copy</span></button>
+        </article>
+        <article class="script" data-for="stopped_replying" data-script="personal_invite">
+          <h3>Personal invite</h3>
+          <p class="line">You mentioned [specific issue]. Would it help to see the first step? I can send a short walkthrough.</p>
+          <button type="button" class="copy" aria-label="Copy personal invite"><svg class="i" aria-hidden="true"><use href="#copy"/></svg><span>Copy</span></button>
+        </article>
+        <article class="script" data-for="no_decision" data-script="call_opener">
+          <h3>Call opener</h3>
+          <p class="line">What would you need to see before deciding? We can start with the outcome, the steps or the risks.</p>
+          <button type="button" class="copy" aria-label="Copy call opener"><svg class="i" aria-hidden="true"><use href="#copy"/></svg><span>Copy</span></button>
+        </article>
+      </div>
+      <div class="next">
+        <aside class="club" aria-labelledby="club-title">
+          <div class="handoff">
+            <a class="video" data-exit="result" rel="sponsored noreferrer" href="https://www.skool.com/closers-blueprint/about?ref=22c22d8b6e7a417b8ec5ff1da0a4634f">
+              <svg class="i play" aria-hidden="true"><use href="#play"/></svg>
+              <span>Skip to Sean’s 8:16 video on Skool</span>
+              <svg class="i external" aria-hidden="true"><use href="#external"/></svg>
+            </a>
+            <p class="disclosure"><strong>Joining is optional. US$97 per month, cancel anytime.</strong> Sean Malone is head coach. I’m Jacob Letourneau, co-founder and coach. I earn 40% of each monthly payment credited to my link.</p>
+          </div>
+          <div class="club-copy">
+            <h3 id="club-title">Inside the Club</h3>
+            <p class="club-description">The free scripts are yours to use. In the Club’s 30-Day Launch Challenge, you’ll script and film your video, send personal invites and work toward booking your next call. Includes one-on-one onboarding and four live Wednesday group calls. Membership continues after the challenge and includes the DISC Personality Selling Course at no extra charge.</p>
+          </div>
+        </aside>
+        <form class="mail" id="delivery" method="post" aria-labelledby="mail-title" data-clarity-mask="true">
+          <h3 id="mail-title">
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="15" rx="3"/><path d="m3 7 9 6 9-6"/></svg>
+            Email me my three scripts
+          </h3>
+          <p class="note" id="mail-note">Optional. We’ll send the scripts even if you leave both boxes unchecked.</p>
+          <div id="form-status" role="status" aria-live="polite" tabindex="-1"></div>
+          <fieldset id="fields" disabled>
+            <legend class="sr">Email delivery</legend>
+            <div class="inputs">
+              <div>
+                <label class="field" for="email">Email address</label>
+                <input id="email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" title="Enter a complete email address, such as name@example.com" required>
+              </div>
+              <div>
+                <label class="field" for="offer">What do you sell? <span class="optional">(optional)</span></label>
+                <input id="offer" name="what_do_you_sell" type="text" maxlength="140" autocomplete="off">
+              </div>
+            </div>
+            <div class="checks">
+              <label class="check"><input type="checkbox" name="founder_fit" id="fit" autocomplete="off"><span>I’m a founder selling B2B services or software on calls.</span></label>
+              <label class="check"><input type="checkbox" name="consent_given" id="marketing" autocomplete="off"><span>Send me three follow-up emails from Jacob about using the scripts and joining the Club.</span></label>
+            </div>
+            <button type="submit" class="submit" id="send">Email me my three scripts</button>
+            <p class="note">Jacob Letourneau from Closer’s Blueprint sends these emails. Unsubscribe in one click from any follow-up email.</p>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="privacy wrap" id="privacy" aria-label="Privacy choices" tabindex="-1">
+    <p><strong>Optional measurement.</strong> Allow cookies for Google Analytics, masked Microsoft Clarity recordings and the X advertising pixel? You can change this under Privacy.</p>
+    <div class="actions">
+      <button type="button" class="decision" id="decline">Decline</button>
+      <button type="button" class="decision" id="allow">Allow</button>
+    </div>
+  </footer>
+
+  <script>
+    const GHL_WEBHOOK_URL = ""; // Public HTTPS JSON endpoint or same-origin path. Never put API keys here.
+    const GA_ID = "G-31081GTQYJ";
+    const CLARITY_ID = "zr4xw27kij";
+    const X_BASE = "rmyst";
+    const X_LEAD = "tw-rmyst-rmysu";
+
+    (() => {
+      "use strict";
+      const $ = id => document.getElementById(id);
+      const params = new URLSearchParams(location.search);
+      const isTest = params.getAll("test").includes("1");
+      const tag = key => {
+        const value = (params.get(key) || "").trim();
+        return /^[a-z0-9_.-]{1,100}$/i.test(value) ? value : "";
+      };
+      const utms = {
+        utm_source:tag("utm_source"), utm_medium:tag("utm_medium"),
+        utm_campaign:tag("utm_campaign"), utm_content:tag("utm_content")
+      };
+      // The channel is a routing hint. Untagged traffic stays outside paid reporting.
+      const channel = /^(paid|paid_social|cpc)$/i.test(utms.utm_medium) ? "paid" : "organic";
+      const choices = Array.from(document.querySelectorAll(".choice"));
+      const cards = Array.from(document.querySelectorAll(".script"));
+      let selected = "";
+      let measuring = false;
+      const privacyKey = "cb.measurement.v1" + (isTest ? ".qa" : "");
+      let preference = "";
+      try { preference = localStorage.getItem(privacyKey) || ""; } catch (_) {}
+      if (navigator.globalPrivacyControl === true) preference = "off";
+
+      function loadTag(url) {
+        const script = document.createElement("script");
+        script.async = true;
+        script.src = url;
+        document.head.appendChild(script);
+      }
+      function track(event, extra = {}) {
+        if (!measuring || typeof window.gtag !== "function") return;
+        try {
+          window.gtag("event", event, {
+            send_to:GA_ID, cb_channel:channel, ...utms,
+            selected_bottleneck:selected || "none", test_mode:isTest,
+            ...(isTest ? {debug_mode:true} : {}), ...extra
+          });
+        } catch (_) { /* Optional measurement must never block the tool. */ }
+      }
+      function startMeasurement() {
+        if (measuring || navigator.globalPrivacyControl === true) return;
+        measuring = true;
+        // Explicit page_view once. Only campaign codes enter the GA page location.
+        const page = new URL(location.href);
+        page.search = "";
+        page.hash = "";
+        Object.entries(utms).forEach(([key,value]) => { if (value) page.searchParams.set(key,value); });
+        if (isTest) page.searchParams.set("test","1");
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+        window.gtag("js", new Date());
+        window.gtag("set", "linker", {domains:[], decorate_forms:false, accept_incoming:false});
+        window.gtag("config", GA_ID, {
+          send_page_view:false, page_location:page.href, page_referrer:"",
+          allow_google_signals:false, allow_ad_personalization_signals:false,
+          test_mode:isTest, ...(isTest ? {debug_mode:true} : {})
+        });
+        track("page_view");
+        loadTag("https://www.googletagmanager.com/gtag/js?id=" + GA_ID);
+
+        window.clarity = window.clarity || function () {
+          (window.clarity.q = window.clarity.q || []).push(arguments);
+        };
+        window.clarity("consentv2", {ad_Storage:"denied", analytics_Storage:"granted"});
+        window.clarity("set", "test_mode", String(isTest));
+        window.clarity("set", "cb_channel", channel);
+        loadTag("https://www.clarity.ms/tag/" + CLARITY_ID);
+
+        // QA sends neither an X visit nor an X conversion.
+        if (isTest) return;
+        if (!window.twq) {
+          const twq = window.twq = function () {
+            if (twq.exe) twq.exe.apply(twq, arguments);
+            else twq.queue.push(arguments);
+          };
+          twq.version = "1.1";
+          twq.queue = [];
+          loadTag("https://static.ads-twitter.com/uwt.js");
+        }
+        window.twq("config", X_BASE);
+      }
+      function showPrivacy(open) {
+        $("privacy").hidden = !open;
+        $("settings").setAttribute("aria-expanded", String(open));
+        $("allow").setAttribute("aria-pressed", String(preference === "on"));
+        $("decline").setAttribute("aria-pressed", String(preference === "off"));
+      }
+      function setPrivacy(allowed) {
+        preference = allowed ? "on" : "off";
+        try { localStorage.setItem(privacyKey,preference); } catch (_) {}
+        showPrivacy(false);
+        $("settings").focus({preventScroll:true});
+        if (allowed) {
+          startMeasurement();
+        } else if (measuring) {
+          measuring = false;
+          window["ga-disable-" + GA_ID] = true;
+          if (window.clarity) window.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:"denied"});
+          // Unload vendor scripts on withdrawal, including the X base.
+          location.reload();
+        }
+      }
+      $("settings").addEventListener("click", () => {
+        showPrivacy(true);
+        $("privacy").focus({preventScroll:true});
+        $("privacy").scrollIntoView({block:"nearest"});
+      });
+      $("allow").addEventListener("click", () => setPrivacy(true));
+      $("decline").addEventListener("click", () => setPrivacy(false));
+      if (navigator.globalPrivacyControl === true) {
+        $("privacy").querySelector("p").textContent = "Your browser’s Global Privacy Control keeps analytics, session recordings and ad tracking off.";
+        $("allow").hidden = true;
+        $("decline").textContent = "Close";
+      }
+      showPrivacy(!preference);
+
+      choices.forEach(button => button.addEventListener("click", () => {
+        const answer = button.dataset.answer;
+        const changed = selected !== answer;
+        selected = answer;
+        choices.forEach(other => other.setAttribute("aria-pressed", String(button === other)));
+        // Start from the canonical order on every selection, including "unsure".
+        const first = cards.find(card => card.dataset.for === answer);
+        const ordered = first ? [first, ...cards.filter(card => card !== first)] : cards;
+        ordered.forEach(card => {
+          card.classList.toggle("best", card === first);
+          card.querySelector(".copy span").textContent = "Copy";
+          card.querySelector(".copy-status").textContent = "";
+          $("scripts").appendChild(card);
+        });
+        $("tip").textContent = first
+          ? "Start with the " + first.querySelector("h3").textContent.toLowerCase() + ". Adapt one line to a real conversation."
+          : "Pick any script and adapt one line to a real conversation.";
+        $("results").hidden = false;
+        $("results-title").focus({preventScroll:true});
+        $("results").scrollIntoView({block:"start"});
+        if (changed) track("cb_answer_selected");
+      }));
+      $("change").addEventListener("click", () => {
+        const button = choices.find(item => item.dataset.answer === selected) || choices[0];
+        button.focus({preventScroll:true});
+        document.querySelector(".intro").scrollIntoView({block:"start"});
+      });
+
+      async function copyLine(node) {
+        // In-app browsers may omit or reject the async Clipboard API.
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          try { await navigator.clipboard.writeText(node.textContent); return true; } catch (_) {}
+        }
+        try {
+          const range = document.createRange();
+          range.selectNodeContents(node);
+          const selection = window.getSelection();
+          selection.removeAllRanges();
+          selection.addRange(range);
+          if (document.execCommand("copy")) {
+            selection.removeAllRanges();
+            return true;
+          }
+        } catch (_) {}
+        return false;
+      }
+      cards.forEach(card => {
+        const button = card.querySelector(".copy");
+        const label = button.querySelector("span");
+        const status = document.createElement("p");
+        status.className = "copy-status";
+        status.setAttribute("role","status");
+        card.appendChild(status);
+        let timer;
+        button.addEventListener("click", async () => {
+          const answer = selected;
+          clearTimeout(timer);
+          const ok = await copyLine(card.querySelector(".line"));
+          if (!ok) {
+            status.className = "copy-status";
+            status.textContent = "Select the script above, then choose Copy on your device.";
+            label.textContent = "Copy";
+            return;
+          }
+          status.className = "copy-status sr";
+          status.textContent = card.querySelector("h3").textContent + " copied.";
+          label.textContent = "Copied";
+          timer = setTimeout(() => { label.textContent = "Copy"; status.textContent = ""; }, 2000);
+          track("cb_script_copied", {script_id:card.dataset.script, selected_bottleneck:answer});
+        });
+      });
+      document.querySelectorAll(".video").forEach(link => {
+        const exactURL = link.getAttribute("href");
+        link.addEventListener("click", event => {
+          link.setAttribute("href",exactURL);
+          track("cb_skool_exit_clicked",{exit_position:link.dataset.exit, transport_type:"beacon"});
+          // Keep native modified clicks. Ordinary exits never inherit UTMs or linker parameters.
+          if (!event.defaultPrevented && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey && event.button === 0) {
+            event.preventDefault();
+            location.assign(exactURL);
+          }
+        });
+      });
+
+      const form = $("delivery");
+      const fields = $("fields");
+      const status = $("form-status");
+      let pending = false;
+      let complete = false;
+      let endpoint = "";
+      let previousAttempt = null;
+      function notice(text, warning = false) {
+        status.classList.toggle("warn", warning);
+        status.textContent = text;
+      }
+      try {
+        const url = new URL(GHL_WEBHOOK_URL.trim(),location.href);
+        if (GHL_WEBHOOK_URL.trim() && url.protocol === "https:" && !url.username && !url.password) {
+          endpoint = url.href;
+        }
+      } catch (_) {}
+      if (endpoint) fields.disabled = false;
+      else {
+        $("mail-note").hidden = true;
+        notice("Email delivery is unavailable right now. You can still copy all three scripts above.", true);
+      }
+
+      function requestID() {
+        if (window.crypto && window.crypto.randomUUID) return window.crypto.randomUUID();
+        return Date.now().toString(36) + "-" + Math.random().toString(36).slice(2);
+      }
+      async function submit(payload) {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 12000);
+        try {
+          const res = await fetch(endpoint, {
+            method:"POST", headers:{"Content-Type":"application/json", Accept:"application/json"},
+            credentials:"omit", cache:"no-store", redirect:"error", referrerPolicy:"no-referrer",
+            signal:controller.signal, body:JSON.stringify(payload)
+          });
+          const body = await res.text();
+          const data = body.trim() ? JSON.parse(body) : {};
+          if (!data || typeof data !== "object" || Array.isArray(data)) throw new Error("Unexpected receipt");
+          if (data.duplicate === true && (res.ok || res.status === 409)) return {duplicate:true};
+          if (!res.ok || data.ok === false || data.success === false || data.saved === false ||
+              data.error || /^(error|failed|rejected)$/i.test(data.status)) throw new Error("Request refused");
+          // An accepted webhook alone cannot establish that a contact is new.
+          return {duplicate:data.is_new === false, isNew:data.is_new === true || (res.status === 201 && data.is_new !== false)};
+        } finally { clearTimeout(timer); }
+      }
+      form.addEventListener("submit", async event => {
+        event.preventDefault();
+        if (!endpoint || pending || complete || !selected || !form.reportValidity()) return;
+        const email = $("email").value.trim().toLowerCase();
+        const values = {
+          email, what_do_you_sell:$("offer").value.trim(), ...utms, cb_channel:channel,
+          selected_bottleneck:selected, founder_fit:$("fit").checked, consent_given:$("marketing").checked,
+          scripts_requested:true, measurement_consent:measuring, is_test:isTest
+        };
+        const click = params.get("twclid") || "";
+        if (measuring && channel === "paid" && utms.utm_source === "x" && /^[\w.-]{1,256}$/.test(click)) {
+          values.twclid = click;
+        }
+        const signature = JSON.stringify(values);
+        // Identical retries reuse the server idempotency key. No form data goes into browser storage.
+        if (!previousAttempt || previousAttempt.signature !== signature) {
+          previousAttempt = {signature, id:requestID(), at:new Date().toISOString()};
+        }
+        const payload = {...values, request_id:previousAttempt.id, requested_at:previousAttempt.at,
+          consent_at:values.consent_given ? previousAttempt.at : null,
+          consent_text:$("marketing").nextElementSibling.textContent};
+        pending = true;
+        fields.disabled = true;
+        form.setAttribute("aria-busy","true");
+        $("send").textContent = "Sending…";
+        notice("");
+        try {
+          const receipt = await submit(payload);
+          complete = true;
+          previousAttempt = null;
+          form.reset();
+          $("mail-note").hidden = true;
+          fields.hidden = true;
+          notice(receipt.duplicate
+            ? "We already have your request. Check your inbox or copy the scripts above."
+            : "Request received. Look for your three scripts in your inbox.");
+          status.focus();
+          if (!receipt.duplicate) {
+            const qualified = receipt.isNew && payload.founder_fit;
+            const details = {selected_bottleneck:payload.selected_bottleneck, founder_fit:payload.founder_fit,
+              consent_given:payload.consent_given, qualified_lead:qualified};
+            track("cb_optin_submitted", details);
+            // The requested email and founder fit define a V2 lead. Marketing is independently optional.
+            if (qualified && measuring && !isTest) {
+              track("generate_lead", details);
+              try { if (window.twq) window.twq("event", X_LEAD, {}); } catch (_) {}
+            }
+          }
+        } catch (_) {
+          notice("We couldn’t confirm your request. Check your inbox, then try again if needed. The scripts are still available above.", true);
+          status.focus();
+        } finally {
+          pending = false;
+          form.removeAttribute("aria-busy");
+          fields.disabled = complete;
+          $("send").textContent = "Email me my three scripts";
+        }
+      });
+      // Initialize vendors last so the scripts, copy actions and both links work independently.
+      if (preference === "on") startMeasurement();
+    })();
+  </script>
+</body>
+</html>
